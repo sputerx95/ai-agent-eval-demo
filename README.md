@@ -4,7 +4,7 @@
 
 Test a customer-facing AI agent the way real customers use it. Scripted conversations go to the agent, an LLM judge grades every reply against the business's written rules, and you get a scored report that quotes the exact words that broke a rule.
 
-This is a small, open version of the approach behind [ForeBug](https://forebug.com), the AI agent testing service I run.
+This is a small, open version of [ForeBug](https://forebug.com), my personal AI agent testing project.
 
 ```mermaid
 flowchart LR
